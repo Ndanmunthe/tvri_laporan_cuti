@@ -1,0 +1,726 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<jasperReport xmlns="http://jasperreports.sourceforge.net/jasperreports" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://jasperreports.sourceforge.net/jasperreports http://jasperreports.sourceforge.net/xsd/jasperreport.xsd" name="null" language="groovy" pageWidth="595" pageHeight="842" columnWidth="555" leftMargin="20" rightMargin="20" topMargin="20" bottomMargin="20" uuid="925b2505-6127-4ef8-aee0-a7165ad8a7d5">
+	<property name="ireport.zoom" value="1.4641000000000015"/>
+	<property name="ireport.x" value="0"/>
+	<property name="ireport.y" value="346"/>
+	<parameter name="kode" class="java.lang.String"/>
+	<queryString>
+		<![CDATA[select *from tbl_pengajuan_cuti where no_surat=$P{kode}]]>
+	</queryString>
+	<field name="no_surat" class="java.lang.String">
+		<fieldDescription><![CDATA[]]></fieldDescription>
+	</field>
+	<field name="tgl_surat" class="java.sql.Date">
+		<fieldDescription><![CDATA[]]></fieldDescription>
+	</field>
+	<field name="nipeg" class="java.lang.String">
+		<fieldDescription><![CDATA[]]></fieldDescription>
+	</field>
+	<field name="nama" class="java.lang.String">
+		<fieldDescription><![CDATA[]]></fieldDescription>
+	</field>
+	<field name="gol" class="java.lang.String">
+		<fieldDescription><![CDATA[]]></fieldDescription>
+	</field>
+	<field name="jabatan" class="java.lang.String">
+		<fieldDescription><![CDATA[]]></fieldDescription>
+	</field>
+	<field name="unitkerja" class="java.lang.String">
+		<fieldDescription><![CDATA[]]></fieldDescription>
+	</field>
+	<field name="nohp" class="java.lang.String">
+		<fieldDescription><![CDATA[]]></fieldDescription>
+	</field>
+	<field name="masakerja" class="java.lang.String">
+		<fieldDescription><![CDATA[]]></fieldDescription>
+	</field>
+	<field name="sisa_cuti1" class="java.lang.String">
+		<fieldDescription><![CDATA[]]></fieldDescription>
+	</field>
+	<field name="sisa_cuti2" class="java.lang.String">
+		<fieldDescription><![CDATA[]]></fieldDescription>
+	</field>
+	<field name="lamacuti" class="java.lang.String">
+		<fieldDescription><![CDATA[]]></fieldDescription>
+	</field>
+	<field name="sisa_cuti" class="java.lang.String">
+		<fieldDescription><![CDATA[]]></fieldDescription>
+	</field>
+	<field name="tgl_mulai_cuti" class="java.sql.Date">
+		<fieldDescription><![CDATA[]]></fieldDescription>
+	</field>
+	<field name="tgl_akhir_cuti" class="java.sql.Date">
+		<fieldDescription><![CDATA[]]></fieldDescription>
+	</field>
+	<field name="alasan_cuti" class="java.lang.String">
+		<fieldDescription><![CDATA[]]></fieldDescription>
+	</field>
+	<field name="alamatcuti" class="java.lang.String">
+		<fieldDescription><![CDATA[]]></fieldDescription>
+	</field>
+	<field name="jenis_cuti" class="java.lang.String">
+		<fieldDescription><![CDATA[]]></fieldDescription>
+	</field>
+	<field name="oleh_pejabat" class="java.lang.String">
+		<fieldDescription><![CDATA[]]></fieldDescription>
+	</field>
+	<field name="nama_pejabat" class="java.lang.String">
+		<fieldDescription><![CDATA[]]></fieldDescription>
+	</field>
+	<field name="nip_pejabat" class="java.lang.String">
+		<fieldDescription><![CDATA[]]></fieldDescription>
+	</field>
+	<field name="kepsta" class="java.lang.String">
+		<fieldDescription><![CDATA[]]></fieldDescription>
+	</field>
+	<field name="nip_kepsta" class="java.lang.String">
+		<fieldDescription><![CDATA[]]></fieldDescription>
+	</field>
+	<field name="pejabat1" class="java.lang.String"/>
+	<field name="pejabat2" class="java.lang.String"/>
+	<background>
+		<band splitType="Stretch"/>
+	</background>
+	<title>
+		<band splitType="Stretch"/>
+	</title>
+	<pageHeader>
+		<band splitType="Stretch"/>
+	</pageHeader>
+	<detail>
+		<band height="781" splitType="Stretch">
+			<rectangle>
+				<reportElement x="0" y="158" width="66" height="15" uuid="c711852b-544c-4ee8-a333-dc6162028dbd"/>
+			</rectangle>
+			<rectangle>
+				<reportElement x="66" y="158" width="194" height="15" uuid="79756b5c-a514-4cd6-ac14-7f9f79e09c8c"/>
+			</rectangle>
+			<rectangle>
+				<reportElement x="260" y="158" width="95" height="15" uuid="a32eb117-ad06-46cb-b2d4-0352dd5eec24"/>
+			</rectangle>
+			<rectangle>
+				<reportElement x="355" y="158" width="200" height="15" uuid="ae09b6fe-edf7-4c1a-aec7-e21ef84b3311"/>
+			</rectangle>
+			<rectangle>
+				<reportElement x="0" y="173" width="66" height="15" uuid="ddd7557f-8b2d-42fe-85ec-fa456e7e5b36"/>
+			</rectangle>
+			<rectangle>
+				<reportElement x="355" y="173" width="200" height="15" uuid="9bca50af-683e-41b0-9f8e-15e2619b36fb"/>
+			</rectangle>
+			<rectangle>
+				<reportElement x="260" y="173" width="95" height="15" uuid="00f0f793-b114-4b76-a4f9-5ceece89fc75"/>
+			</rectangle>
+			<rectangle>
+				<reportElement x="66" y="173" width="194" height="15" uuid="18db71e8-3d0f-465e-a9ba-8e31b42f6006"/>
+			</rectangle>
+			<rectangle>
+				<reportElement x="0" y="188" width="66" height="15" uuid="f433e828-b1cc-4284-ba97-afbf32ddec23"/>
+			</rectangle>
+			<rectangle>
+				<reportElement x="355" y="188" width="200" height="15" uuid="a4e83239-0c06-4221-ac56-5b4915feb6e2"/>
+			</rectangle>
+			<rectangle>
+				<reportElement x="260" y="188" width="95" height="15" uuid="4863ceec-0d84-476c-88bb-6b86901c153e"/>
+			</rectangle>
+			<rectangle>
+				<reportElement x="66" y="188" width="194" height="15" uuid="d3f55bd7-92d8-403f-bc52-b57a677a34c0"/>
+			</rectangle>
+			<rectangle>
+				<reportElement x="0" y="218" width="555" height="15" uuid="7a57be27-4130-494f-99c3-24ff60a64ee4"/>
+			</rectangle>
+			<staticText>
+				<reportElement x="0" y="203" width="150" height="15" uuid="5f4681f1-a4f7-4c95-89d9-4f69fbcb7f5c"/>
+				<textElement verticalAlignment="Bottom">
+					<font size="9"/>
+				</textElement>
+				<text><![CDATA[II. JENIS CUTI YANG DIAMBIL]]></text>
+			</staticText>
+			<staticText>
+				<reportElement x="0" y="143" width="100" height="15" uuid="aa706dd4-49a8-4afb-90e9-f9e2939d268e"/>
+				<textElement verticalAlignment="Bottom">
+					<font size="9"/>
+				</textElement>
+				<text><![CDATA[I. DATA PEGAWAI]]></text>
+			</staticText>
+			<rectangle>
+				<reportElement x="0" y="248" width="555" height="15" uuid="6a0e3a1c-df59-467d-b0a2-bc3498f0ff6f"/>
+			</rectangle>
+			<staticText>
+				<reportElement x="0" y="233" width="150" height="15" uuid="329a4f73-4ef0-4296-831b-5595c5553543"/>
+				<textElement verticalAlignment="Bottom">
+					<font size="9"/>
+				</textElement>
+				<text><![CDATA[III. ALASAN CUTI]]></text>
+			</staticText>
+			<rectangle>
+				<reportElement x="0" y="278" width="555" height="15" uuid="d2f0317b-ef67-46eb-8a68-fbdf93c6a8e0"/>
+			</rectangle>
+			<rectangle>
+				<reportElement x="0" y="278" width="53" height="15" uuid="0ed3a642-4f6b-4794-a22e-af36cdc78000"/>
+			</rectangle>
+			<rectangle>
+				<reportElement x="53" y="278" width="170" height="15" uuid="d75880fc-58a5-4929-948a-dd4287e43ece"/>
+			</rectangle>
+			<rectangle>
+				<reportElement x="389" y="278" width="24" height="15" uuid="d4d77add-1fd4-4b35-a50a-6af60e38aac7"/>
+			</rectangle>
+			<rectangle>
+				<reportElement x="223" y="278" width="37" height="15" uuid="d76d7181-f801-45bc-b4be-8318600363a4"/>
+			</rectangle>
+			<staticText>
+				<reportElement x="0" y="293" width="150" height="15" uuid="f33819be-feb6-4bce-91c5-816e8d76fb56"/>
+				<textElement verticalAlignment="Bottom">
+					<font size="9"/>
+				</textElement>
+				<text><![CDATA[V. CATATAN CUTI***]]></text>
+			</staticText>
+			<rectangle>
+				<reportElement x="66" y="308" width="41" height="15" uuid="dba76e8d-3922-4235-82a8-c29852ad1a6d"/>
+			</rectangle>
+			<rectangle>
+				<reportElement x="0" y="308" width="66" height="15" uuid="45ef1c11-1252-425c-af7b-5dd263b1d01a"/>
+			</rectangle>
+			<rectangle>
+				<reportElement x="0" y="323" width="66" height="15" uuid="f513354c-e980-4c95-945d-90c344ec62a5"/>
+			</rectangle>
+			<rectangle>
+				<reportElement x="66" y="323" width="41" height="15" uuid="425cb3dd-0e18-4600-afd2-5dba8ae86bb3"/>
+			</rectangle>
+			<rectangle>
+				<reportElement x="107" y="323" width="448" height="45" uuid="6ed6df3d-6172-490b-8daa-ab551b335c04"/>
+			</rectangle>
+			<rectangle>
+				<reportElement x="66" y="338" width="41" height="15" uuid="f291351b-c3ad-4b12-a4b5-97d3a51668b9"/>
+			</rectangle>
+			<rectangle>
+				<reportElement x="0" y="338" width="66" height="15" uuid="de3ee20b-1c3b-4850-bb74-731d9d842dd4"/>
+			</rectangle>
+			<rectangle>
+				<reportElement x="0" y="353" width="66" height="15" uuid="ab320b73-d5c4-4bb6-ba08-710715f75bda"/>
+			</rectangle>
+			<rectangle>
+				<reportElement x="66" y="353" width="41" height="15" uuid="71368576-07e9-499f-b037-3cd0d7c61bb1"/>
+			</rectangle>
+			<staticText>
+				<reportElement x="0" y="368" width="205" height="15" uuid="2d90a36c-ff6c-4bb4-a288-2655726885c5"/>
+				<textElement verticalAlignment="Bottom">
+					<font size="9"/>
+				</textElement>
+				<text><![CDATA[VI. ALAMAT SELAMA MENJALAKAN CUTI]]></text>
+			</staticText>
+			<rectangle>
+				<reportElement x="376" y="383" width="179" height="66" uuid="c3f85ce0-f8d9-4f14-8b3d-c1729993cc6b"/>
+			</rectangle>
+			<staticText>
+				<reportElement x="0" y="449" width="205" height="15" uuid="3d0c9160-15de-4a86-b0de-3f712b93d658"/>
+				<textElement verticalAlignment="Bottom">
+					<font size="9"/>
+				</textElement>
+				<text><![CDATA[VII. PERTIMBANGAN ATASAN LANGSUNG]]></text>
+			</staticText>
+			<staticText>
+				<reportElement x="0" y="544" width="334" height="15" uuid="c5a89370-4672-4455-a1cb-4de5e2973b55"/>
+				<textElement verticalAlignment="Bottom">
+					<font size="9"/>
+				</textElement>
+				<text><![CDATA[VIII. KEPUTUSAN PEJABAT YANG BERWENANG MEMBERIKAN CUTI***]]></text>
+			</staticText>
+			<rectangle>
+				<reportElement x="0" y="574" width="555" height="81" uuid="d73151e1-1fcb-4c73-9d29-08bdd9fda5e7"/>
+			</rectangle>
+			<rectangle>
+				<reportElement x="376" y="479" width="179" height="65" uuid="10cb2e36-0946-4215-bf8e-33b384221f7c"/>
+			</rectangle>
+			<rectangle>
+				<reportElement x="0" y="398" width="260" height="51" uuid="92a56381-83b9-4396-9bfa-173314fee360"/>
+			</rectangle>
+			<rectangle>
+				<reportElement x="260" y="383" width="116" height="15" uuid="6e717a9a-3103-4056-8af5-69ffae9d09ed"/>
+			</rectangle>
+			<rectangle>
+				<reportElement x="0" y="383" width="260" height="15" uuid="821d4db8-3df8-471d-9ed2-66d39a3ccaa3"/>
+			</rectangle>
+			<rectangle>
+				<reportElement x="0" y="464" width="66" height="15" uuid="86d8b536-6f45-4ff9-99c9-f37443e3d543"/>
+			</rectangle>
+			<rectangle>
+				<reportElement x="0" y="559" width="66" height="15" uuid="b2cc59b7-4bc7-48a1-a84a-70298e61cc5c"/>
+			</rectangle>
+			<rectangle>
+				<reportElement x="66" y="464" width="143" height="15" uuid="b3497758-496b-4df4-b38f-74b11924f1e3"/>
+			</rectangle>
+			<rectangle>
+				<reportElement x="66" y="559" width="139" height="15" uuid="ce7894b5-efc4-4c9c-bd7b-6bcf711b53de"/>
+			</rectangle>
+			<rectangle>
+				<reportElement x="205" y="464" width="171" height="15" uuid="0818c5af-3b85-4de6-a4cb-021aa6e8da4b"/>
+			</rectangle>
+			<rectangle>
+				<reportElement x="205" y="559" width="171" height="15" uuid="36802084-0345-470f-b435-2bc07f8ca533"/>
+			</rectangle>
+			<rectangle>
+				<reportElement x="376" y="464" width="179" height="15" uuid="2ca2582a-0e3e-4eff-9578-a62ea23950c6"/>
+			</rectangle>
+			<rectangle>
+				<reportElement x="376" y="559" width="179" height="15" uuid="840b9480-8ad2-4726-a6df-4943f2778bac"/>
+			</rectangle>
+			<rectangle>
+				<reportElement x="107" y="308" width="448" height="15" uuid="eff4f61b-8d4b-4e45-b6a3-76e8e24e878d"/>
+			</rectangle>
+			<staticText>
+				<reportElement x="0" y="715" width="118" height="45" forecolor="#000099" uuid="a7010866-286f-412d-a5be-7b3671c57329"/>
+				<textElement verticalAlignment="Middle">
+					<font size="7" isBold="true"/>
+				</textElement>
+				<text><![CDATA[LEMBAGA PENYIARAN PUBLIK
+TELEVISI REPUBLIK INDONESIA
+STASIUN SUMATERA BARAT]]></text>
+			</staticText>
+			<break>
+				<reportElement x="0" y="715" width="100" height="1" uuid="ff275101-b91f-43f9-a789-08c09dd914d5"/>
+			</break>
+			<staticText>
+				<reportElement x="272" y="715" width="103" height="45" forecolor="#000099" uuid="eab14cb7-9ec2-44b9-8da6-782c1eb7f1d2"/>
+				<textElement verticalAlignment="Middle">
+					<font size="7" isBold="false"/>
+				</textElement>
+				<text><![CDATA[JL. PADANG BY PASS KM. 16
+KOTO PANJANG, PADANG
+SUMATERA BARAT (25175)
+INDONESIA]]></text>
+			</staticText>
+			<staticText>
+				<reportElement x="475" y="715" width="80" height="45" forecolor="#000099" uuid="6a2dcff9-2486-4df4-b9eb-f5b74adad59f"/>
+				<textElement verticalAlignment="Middle">
+					<font size="7" isBold="true"/>
+				</textElement>
+				<text><![CDATA[P 0751 - 463131,
+  0751 - 463132
+F 0751 - 463130
+www.tvrisumbar.co.id]]></text>
+			</staticText>
+			<staticText>
+				<reportElement x="0" y="263" width="150" height="15" uuid="496fa73e-afc9-4982-86c0-feded2cd352b"/>
+				<textElement verticalAlignment="Bottom">
+					<font size="9"/>
+				</textElement>
+				<text><![CDATA[IV. LAMANYA CUTI]]></text>
+			</staticText>
+			<rectangle>
+				<reportElement x="260" y="398" width="116" height="51" uuid="ff3a14d8-af8a-4916-85a3-66f8929858bc"/>
+			</rectangle>
+			<staticText>
+				<reportElement x="376" y="383" width="179" height="15" uuid="137b530f-c747-4217-b4bf-73fb7acb208c"/>
+				<textElement textAlignment="Center">
+					<font size="8"/>
+				</textElement>
+				<text><![CDATA[Hormat saya,]]></text>
+			</staticText>
+			<textField>
+				<reportElement x="376" y="419" width="179" height="15" uuid="39a7e2f3-b95f-4d60-9b09-747f1f230fbd"/>
+				<textElement textAlignment="Center" verticalAlignment="Bottom">
+					<font size="8"/>
+				</textElement>
+				<textFieldExpression><![CDATA[$F{nama}]]></textFieldExpression>
+			</textField>
+			<textField>
+				<reportElement x="376" y="434" width="179" height="15" uuid="ac03751e-98b0-43eb-8fef-63a1e7b85858"/>
+				<textElement textAlignment="Center" verticalAlignment="Bottom">
+					<font size="8"/>
+				</textElement>
+				<textFieldExpression><![CDATA[$F{nipeg}]]></textFieldExpression>
+			</textField>
+			<rectangle>
+				<reportElement x="0" y="479" width="376" height="65" uuid="c29ea6e9-f40d-4623-9785-1efec12d565d"/>
+			</rectangle>
+			<textField>
+				<reportElement x="376" y="514" width="179" height="15" uuid="8c502a78-d9e7-4b95-801c-d1cd909e966c"/>
+				<textElement textAlignment="Center" verticalAlignment="Bottom">
+					<font size="8"/>
+				</textElement>
+				<textFieldExpression><![CDATA[$F{nama_pejabat}]]></textFieldExpression>
+			</textField>
+			<textField>
+				<reportElement x="375" y="529" width="180" height="15" uuid="399d229c-7a16-4aaa-a9b6-30484421432d"/>
+				<textElement textAlignment="Center" verticalAlignment="Bottom">
+					<font size="8"/>
+				</textElement>
+				<textFieldExpression><![CDATA[$F{nip_pejabat}]]></textFieldExpression>
+			</textField>
+			<rectangle>
+				<reportElement x="376" y="574" width="179" height="81" uuid="cb034fb7-2e8a-442f-ad0c-91c04d9079af"/>
+			</rectangle>
+			<textField>
+				<reportElement x="376" y="625" width="179" height="15" uuid="6da83946-8bfe-47f3-87eb-2d20d7861186"/>
+				<textElement textAlignment="Center" verticalAlignment="Bottom">
+					<font size="8"/>
+				</textElement>
+				<textFieldExpression><![CDATA[$F{kepsta}]]></textFieldExpression>
+			</textField>
+			<textField>
+				<reportElement x="375" y="640" width="180" height="15" uuid="914d83e9-bdef-4370-825e-940c10a23fb0"/>
+				<textElement textAlignment="Center" verticalAlignment="Bottom">
+					<font size="8"/>
+				</textElement>
+				<textFieldExpression><![CDATA[$F{nip_kepsta}]]></textFieldExpression>
+			</textField>
+			<image>
+				<reportElement x="0" y="0" width="119" height="43" uuid="bd62b0c6-8d7f-4a12-9561-816500d2d149"/>
+				<imageExpression><![CDATA["C:\\Users\\LENOVO\\Pictures\\logo_tvri.jpg"]]></imageExpression>
+			</image>
+			<staticText>
+				<reportElement x="16" y="43" width="91" height="60" uuid="3b09992e-ed88-4b42-9cd9-2fa896fc00ae"/>
+				<textElement verticalAlignment="Top">
+					<font size="9"/>
+				</textElement>
+				<text><![CDATA[Kepada Yth.
+Kepala LPP TVRI
+Sumatera Barat
+di Padang]]></text>
+			</staticText>
+			<staticText>
+				<reportElement x="159" y="103" width="227" height="20" uuid="227757d7-97ab-4d1a-afa8-6a633ee07450"/>
+				<textElement textAlignment="Center" verticalAlignment="Middle">
+					<font size="9"/>
+				</textElement>
+				<text><![CDATA[SURAT PERMINTAAN DAN PEMBERIAN CUTI]]></text>
+			</staticText>
+			<staticText>
+				<reportElement x="195" y="123" width="39" height="20" uuid="24870c34-b19b-4a1d-9f95-3c1147daa215"/>
+				<textElement textAlignment="Center" verticalAlignment="Middle">
+					<font size="9"/>
+				</textElement>
+				<text><![CDATA[Nomor :]]></text>
+			</staticText>
+			<textField>
+				<reportElement x="234" y="123" width="100" height="20" uuid="b666a295-19b4-4c62-b920-0689b4445f3e"/>
+				<textElement textAlignment="Center" verticalAlignment="Middle">
+					<font size="9"/>
+				</textElement>
+				<textFieldExpression><![CDATA[$F{no_surat}]]></textFieldExpression>
+			</textField>
+			<staticText>
+				<reportElement x="403" y="43" width="46" height="20" uuid="fd28c743-da44-48f2-bd28-aa70066def23"/>
+				<textElement>
+					<font size="9"/>
+				</textElement>
+				<text><![CDATA[Padang,]]></text>
+			</staticText>
+			<textField pattern="dd MMMMM yyyy">
+				<reportElement x="449" y="43" width="100" height="20" uuid="98799378-19d0-4044-a379-2cf93b6eeda6"/>
+				<textElement>
+					<font size="9"/>
+				</textElement>
+				<textFieldExpression><![CDATA[$F{tgl_surat}]]></textFieldExpression>
+			</textField>
+			<staticText>
+				<reportElement x="0" y="158" width="66" height="15" uuid="e27116fe-2485-4190-938d-3693de2489e1"/>
+				<textElement verticalAlignment="Middle">
+					<font size="9"/>
+				</textElement>
+				<text><![CDATA[ Nama]]></text>
+			</staticText>
+			<textField>
+				<reportElement x="76" y="158" width="184" height="15" uuid="b48fde5b-f0a6-469f-8f7a-563ef0f57a9d"/>
+				<textElement verticalAlignment="Middle">
+					<font size="9"/>
+				</textElement>
+				<textFieldExpression><![CDATA[$F{nama}]]></textFieldExpression>
+			</textField>
+			<staticText>
+				<reportElement x="0" y="173" width="66" height="15" uuid="5a3b5bcd-d586-48ae-b1e5-76b5f243899f"/>
+				<textElement verticalAlignment="Middle">
+					<font size="9"/>
+				</textElement>
+				<text><![CDATA[ Jabatan]]></text>
+			</staticText>
+			<textField>
+				<reportElement x="76" y="173" width="184" height="15" uuid="7087bcef-6ce5-4790-b8ab-aabe6e4f8a10"/>
+				<textElement verticalAlignment="Middle">
+					<font size="9"/>
+				</textElement>
+				<textFieldExpression><![CDATA[$F{jabatan}]]></textFieldExpression>
+			</textField>
+			<staticText>
+				<reportElement x="0" y="188" width="66" height="15" uuid="21789623-5d31-4f50-8097-26af9e2f60fa"/>
+				<textElement verticalAlignment="Middle">
+					<font size="9"/>
+				</textElement>
+				<text><![CDATA[ Unit Kerja]]></text>
+			</staticText>
+			<textField>
+				<reportElement x="76" y="188" width="184" height="15" uuid="c79d28fb-fbd0-4bb8-b7bd-1b5011926023"/>
+				<textElement verticalAlignment="Middle">
+					<font size="9"/>
+				</textElement>
+				<textFieldExpression><![CDATA[$F{unitkerja}]]></textFieldExpression>
+			</textField>
+			<staticText>
+				<reportElement x="260" y="158" width="95" height="15" uuid="4d4f33d6-04cb-4518-a43e-f5cd18458df2"/>
+				<textElement verticalAlignment="Middle">
+					<font size="9"/>
+				</textElement>
+				<text><![CDATA[ NIP / NIPEG]]></text>
+			</staticText>
+			<textField>
+				<reportElement x="365" y="158" width="190" height="15" uuid="0bc9e85c-abd6-4804-86b5-1e6ffe68f064"/>
+				<textElement verticalAlignment="Middle">
+					<font size="9"/>
+				</textElement>
+				<textFieldExpression><![CDATA[$F{nipeg}]]></textFieldExpression>
+			</textField>
+			<staticText>
+				<reportElement x="260" y="173" width="95" height="15" uuid="fbb15029-ff4a-4a65-a17e-cb8e9adf14df"/>
+				<textElement verticalAlignment="Middle">
+					<font size="9"/>
+				</textElement>
+				<text><![CDATA[ Masa Kerja]]></text>
+			</staticText>
+			<textField>
+				<reportElement x="365" y="173" width="11" height="15" uuid="0661a136-de7d-4a40-aa95-b1d8d56f0d63"/>
+				<textElement verticalAlignment="Middle">
+					<font size="9"/>
+				</textElement>
+				<textFieldExpression><![CDATA[$F{masakerja}]]></textFieldExpression>
+			</textField>
+			<staticText>
+				<reportElement x="260" y="188" width="95" height="15" uuid="13e82473-786f-43a7-b52a-182495b43d18"/>
+				<textElement verticalAlignment="Middle">
+					<font size="9"/>
+				</textElement>
+				<text><![CDATA[ Golongan]]></text>
+			</staticText>
+			<textField>
+				<reportElement x="365" y="188" width="190" height="15" uuid="8e980cbf-1eea-4460-ae91-330370ffb7d3"/>
+				<textElement verticalAlignment="Middle">
+					<font size="9"/>
+				</textElement>
+				<textFieldExpression><![CDATA[$F{gol}]]></textFieldExpression>
+			</textField>
+			<textField>
+				<reportElement x="7" y="218" width="188" height="15" uuid="33033eba-e0e3-49f4-a652-e2989ba6d465"/>
+				<textElement verticalAlignment="Middle">
+					<font size="9"/>
+				</textElement>
+				<textFieldExpression><![CDATA[$F{jenis_cuti}]]></textFieldExpression>
+			</textField>
+			<textField>
+				<reportElement x="7" y="248" width="548" height="15" uuid="956ba3c2-d154-4ca5-90e6-b57b784da68f"/>
+				<textElement verticalAlignment="Middle">
+					<font size="9"/>
+				</textElement>
+				<textFieldExpression><![CDATA[$F{alasan_cuti}]]></textFieldExpression>
+			</textField>
+			<staticText>
+				<reportElement x="0" y="278" width="53" height="15" uuid="dbc0e9f3-42bc-41fe-b7d9-b4059d0a729d"/>
+				<textElement verticalAlignment="Middle">
+					<font size="9"/>
+				</textElement>
+				<text><![CDATA[ Selama]]></text>
+			</staticText>
+			<textField>
+				<reportElement x="59" y="278" width="17" height="15" uuid="975f06a6-5017-425b-9ac3-be48aa79329e"/>
+				<textElement verticalAlignment="Middle">
+					<font size="9"/>
+				</textElement>
+				<textFieldExpression><![CDATA[$F{lamacuti}]]></textFieldExpression>
+			</textField>
+			<staticText>
+				<reportElement x="78" y="278" width="31" height="15" uuid="bf0a7b74-f19e-4050-8a90-8c7a3df851bd"/>
+				<textElement verticalAlignment="Middle">
+					<font size="9"/>
+				</textElement>
+				<text><![CDATA[Hari]]></text>
+			</staticText>
+			<staticText>
+				<reportElement x="386" y="173" width="54" height="15" uuid="290ec562-11da-45a0-8686-ca4e958960b2"/>
+				<textElement verticalAlignment="Middle">
+					<font size="9"/>
+				</textElement>
+				<text><![CDATA[Tahun]]></text>
+			</staticText>
+			<staticText>
+				<reportElement x="223" y="278" width="37" height="15" uuid="9d6561f1-ec96-408d-9dd5-83220aab8b7d"/>
+				<textElement textAlignment="Center" verticalAlignment="Middle">
+					<font size="9"/>
+				</textElement>
+				<text><![CDATA[Mulai]]></text>
+			</staticText>
+			<textField pattern="dd MMMMM yyyy">
+				<reportElement x="265" y="278" width="124" height="15" uuid="91f20309-188d-48c6-aca0-ccd119c3d24a"/>
+				<textElement verticalAlignment="Middle">
+					<font size="9"/>
+				</textElement>
+				<textFieldExpression><![CDATA[$F{tgl_mulai_cuti}]]></textFieldExpression>
+			</textField>
+			<textField pattern="dd MMMMM yyyy">
+				<reportElement x="430" y="278" width="125" height="15" uuid="5c230748-88d8-4d40-ae0b-77994f2028ca"/>
+				<textElement verticalAlignment="Middle">
+					<font size="9"/>
+				</textElement>
+				<textFieldExpression><![CDATA[$F{tgl_akhir_cuti}]]></textFieldExpression>
+			</textField>
+			<staticText>
+				<reportElement x="389" y="278" width="24" height="15" uuid="6d1fbc81-c4b7-44e7-9e23-ed4db02efd1d"/>
+				<textElement textAlignment="Center" verticalAlignment="Middle">
+					<font size="9"/>
+				</textElement>
+				<text><![CDATA[s / d]]></text>
+			</staticText>
+			<staticText>
+				<reportElement x="107" y="308" width="100" height="15" uuid="4fcca252-0ea8-42bd-9cee-f562bab8b801"/>
+				<textElement textAlignment="Center" verticalAlignment="Middle">
+					<font size="9"/>
+				</textElement>
+				<text><![CDATA[Keterangan]]></text>
+			</staticText>
+			<textField>
+				<reportElement x="109" y="323" width="98" height="30" uuid="feb972cf-c715-44d7-abac-83c59f68a7a6"/>
+				<textElement textAlignment="Center" verticalAlignment="Middle">
+					<font size="9"/>
+				</textElement>
+				<textFieldExpression><![CDATA[$F{jenis_cuti}]]></textFieldExpression>
+			</textField>
+			<staticText>
+				<reportElement x="66" y="308" width="41" height="15" uuid="00a282a8-6397-4f35-bb16-dfeed8b47167"/>
+				<textElement textAlignment="Center" verticalAlignment="Middle">
+					<font size="9"/>
+				</textElement>
+				<text><![CDATA[Sisa]]></text>
+			</staticText>
+			<staticText>
+				<reportElement x="0" y="308" width="66" height="15" uuid="7e0efec6-3f78-4603-bb4f-db0f226be629"/>
+				<textElement textAlignment="Center" verticalAlignment="Middle">
+					<font size="9"/>
+				</textElement>
+				<text><![CDATA[Tahun]]></text>
+			</staticText>
+			<staticText>
+				<reportElement x="0" y="323" width="66" height="15" uuid="1f010b43-3b06-4060-ae85-d5446242d815"/>
+				<textElement textAlignment="Center" verticalAlignment="Middle">
+					<font size="9"/>
+				</textElement>
+				<text><![CDATA[N-2]]></text>
+			</staticText>
+			<staticText>
+				<reportElement x="0" y="338" width="66" height="15" uuid="6a3a0ec3-280c-420f-8479-32c092bc36b0"/>
+				<textElement textAlignment="Center" verticalAlignment="Middle">
+					<font size="9"/>
+				</textElement>
+				<text><![CDATA[N-1]]></text>
+			</staticText>
+			<staticText>
+				<reportElement x="0" y="353" width="66" height="15" uuid="7b73cef9-fd3c-4151-8a1b-e2807bf0ea16"/>
+				<textElement textAlignment="Center" verticalAlignment="Middle">
+					<font size="9"/>
+				</textElement>
+				<text><![CDATA[N]]></text>
+			</staticText>
+			<textField>
+				<reportElement x="66" y="353" width="41" height="15" uuid="52fdb68e-bc8b-4e07-89f6-d77b1773eac8"/>
+				<textElement textAlignment="Center" verticalAlignment="Middle">
+					<font size="9"/>
+				</textElement>
+				<textFieldExpression><![CDATA[$F{sisa_cuti}]]></textFieldExpression>
+			</textField>
+			<staticText>
+				<reportElement x="0" y="383" width="260" height="15" uuid="4fab3678-cc69-4fdc-a1cd-72a1613b64ae"/>
+				<textElement textAlignment="Center" verticalAlignment="Middle">
+					<font size="9"/>
+				</textElement>
+				<text><![CDATA[Alamat Lengkap]]></text>
+			</staticText>
+			<staticText>
+				<reportElement x="260" y="383" width="115" height="15" uuid="0eab66ee-2dbc-4b25-a5e7-558c77e7e4b6"/>
+				<textElement textAlignment="Center" verticalAlignment="Middle">
+					<font size="9"/>
+				</textElement>
+				<text><![CDATA[TELEPON]]></text>
+			</staticText>
+			<textField>
+				<reportElement x="7" y="399" width="253" height="50" uuid="f4a742d5-dc45-4654-bafc-c27beea56732"/>
+				<textElement>
+					<font size="9"/>
+				</textElement>
+				<textFieldExpression><![CDATA[$F{alamatcuti}]]></textFieldExpression>
+			</textField>
+			<textField>
+				<reportElement x="260" y="399" width="115" height="50" uuid="b2f16eb7-af9d-4c3a-8618-d69692302022"/>
+				<textElement textAlignment="Center" verticalAlignment="Top">
+					<font size="9"/>
+				</textElement>
+				<textFieldExpression><![CDATA[$F{nohp}]]></textFieldExpression>
+			</textField>
+			<staticText>
+				<reportElement x="2" y="464" width="64" height="15" uuid="ae067f04-cce3-4de6-a742-ec005ef400f3"/>
+				<textElement textAlignment="Center" verticalAlignment="Middle">
+					<font size="9"/>
+				</textElement>
+				<text><![CDATA[DISETUJUI]]></text>
+			</staticText>
+			<staticText>
+				<reportElement x="66" y="464" width="139" height="15" uuid="e73628c5-9f32-4085-9d35-d8e66863d404"/>
+				<textElement textAlignment="Center" verticalAlignment="Middle">
+					<font size="9"/>
+				</textElement>
+				<text><![CDATA[PERUBAHAN***]]></text>
+			</staticText>
+			<staticText>
+				<reportElement x="205" y="464" width="170" height="15" uuid="10714bcb-171d-4859-89d1-0e90eec2fd9f"/>
+				<textElement textAlignment="Center" verticalAlignment="Middle">
+					<font size="9"/>
+				</textElement>
+				<text><![CDATA[DITANGGUHKAN***]]></text>
+			</staticText>
+			<staticText>
+				<reportElement x="0" y="559" width="66" height="15" uuid="1ddf397f-49e5-482e-afd3-19e2e19e0da1"/>
+				<textElement textAlignment="Center" verticalAlignment="Middle">
+					<font size="9"/>
+				</textElement>
+				<text><![CDATA[DISETUJUI]]></text>
+			</staticText>
+			<staticText>
+				<reportElement x="66" y="559" width="139" height="15" uuid="7994f310-2092-43e2-a3e2-d973ce1d9d69"/>
+				<textElement textAlignment="Center" verticalAlignment="Middle">
+					<font size="9"/>
+				</textElement>
+				<text><![CDATA[PERUBAHAN***]]></text>
+			</staticText>
+			<staticText>
+				<reportElement x="206" y="559" width="170" height="15" uuid="d6202d55-f3de-4e21-87ad-fd9ba79568c1"/>
+				<textElement textAlignment="Center" verticalAlignment="Middle">
+					<font size="9"/>
+				</textElement>
+				<text><![CDATA[DITANGGUHKAN***]]></text>
+			</staticText>
+			<staticText>
+				<reportElement x="376" y="464" width="179" height="15" uuid="6ae41920-863c-4a39-b952-3ecda9ecd9bc"/>
+				<textElement textAlignment="Center" verticalAlignment="Middle">
+					<font size="9"/>
+				</textElement>
+				<text><![CDATA[TIDAK DISETUJUI***]]></text>
+			</staticText>
+			<staticText>
+				<reportElement x="376" y="559" width="179" height="15" uuid="6ee3cde3-faad-42e8-8b08-1538fe81807a"/>
+				<textElement textAlignment="Center" verticalAlignment="Middle">
+					<font size="9"/>
+				</textElement>
+				<text><![CDATA[TIDAK DISETUJUI***]]></text>
+			</staticText>
+			<textField>
+				<reportElement x="376" y="574" width="179" height="31" uuid="0cf4fa48-db27-470d-a6b3-8acc7c330cc3"/>
+				<textElement textAlignment="Center" verticalAlignment="Top">
+					<font size="8"/>
+				</textElement>
+				<textFieldExpression><![CDATA[$F{pejabat1}]]></textFieldExpression>
+			</textField>
+			<textField>
+				<reportElement x="376" y="479" width="179" height="35" uuid="8f718d31-2239-48ca-a2c3-361b605ffac5"/>
+				<textElement textAlignment="Center">
+					<font size="8"/>
+				</textElement>
+				<textFieldExpression><![CDATA[$F{pejabat2}]]></textFieldExpression>
+			</textField>
+		</band>
+	</detail>
+</jasperReport>
